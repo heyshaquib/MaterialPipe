@@ -29,8 +29,6 @@ local.properties
 keystore.properties
 keystore/
 
-# Schemas
-app/schemas/
 
 # Local scripts
 build_release_apk.bat
