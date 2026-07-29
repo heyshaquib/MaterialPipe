@@ -1,0 +1,50 @@
+# Built application files
+*.apk
+*.aar
+*.ap_
+*.aab
+
+# Files for the ART/Dalvik VM
+*.dex
+
+# Java class files
+*.class
+
+# Generated files
+bin/
+gen/
+out/
+build/
+
+# Gradle files
+.gradle/
+local.properties
+
+# Android Studio
+*.iml
+.idea/
+.DS_Store
+
+# Signing
+keystore.properties
+keystore/
+
+# Schemas
+app/schemas/
+
+# Local scripts
+build_release_apk.bat
+
+# Caches & Logs
+*.log
+.cxx/
+.kotlin/
+
+# OS-generated files
+Thumbs.db
+desktop.ini
+*~
+
+# Testing & Reports
+/app/build/reports/
+/app/build/test-results/
