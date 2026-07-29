@@ -8,7 +8,7 @@ class SponsorBlockTest {
     @Test
     fun testParse() {
         val json = Json { ignoreUnknownKeys = true; isLenient = true }
-        val body = java.io.File("bc73.json").readText()
+        val body = """[{"videoID": "9Pt1uZPL4Ew", "hash": "bc73", "segments": [{"segment": [10.0, 30.0], "category": "sponsor", "UUID": "abc12345"}]}]"""
         try {
             val hashResponses = json.decodeFromString<List<SponsorBlockHashResponse>>(body)
             println("Success: ${hashResponses.size} videos")

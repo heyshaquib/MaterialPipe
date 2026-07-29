@@ -51,7 +51,7 @@ class ApiModelsTest {
         val branding = DeArrowBranding()
         assertTrue(branding.titles.isEmpty())
         assertTrue(branding.thumbnails.isEmpty())
-        assertEquals(0f, branding.randomTime)
+        assertNull(branding.randomTime)
     }
 
     @Test

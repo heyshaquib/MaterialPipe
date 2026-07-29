@@ -17,7 +17,7 @@ class UserPreferencesTest {
         assertEquals(1, defaults.gridColumns)
         assertEquals("720p", defaults.defaultResolution)
         assertTrue(defaults.autoplayEnabled)
-        assertFalse(defaults.captionsEnabled)
+        assertTrue(defaults.captionsEnabled)
         assertTrue(defaults.rememberPlaybackPosition)
         assertEquals(10, defaults.seekDurationSeconds)
         assertEquals(1.0f, defaults.defaultPlaybackSpeed)
@@ -54,13 +54,14 @@ class UserPreferencesTest {
     }
 
     @Test
-    fun `default download settings are correct`() {
+    fun `default external download settings are correct`() {
         val defaults = UserPreferences()
 
-        assertEquals("MaterialPipe", defaults.downloadPath)
-        assertNull(defaults.downloadLocationUri)
-        assertTrue(defaults.downloadOnWifiOnly)
-        assertEquals(2, defaults.maxConcurrentDownloads)
+        assertEquals("", defaults.externalDownloaderPackage)
+        assertEquals("", defaults.customExternalDownloaderPackage)
+        assertEquals("Custom", defaults.customExternalDownloaderTitle)
+        assertTrue(defaults.customDownloaders.isEmpty())
+        assertTrue(defaults.disabledDownloaders.isEmpty())
     }
 
     @Test

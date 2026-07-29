@@ -2,7 +2,7 @@
 <h4 align="center">A libre lightweight streaming front-end for Android, powered by Jetpack Compose and Material Design 3.</h4>
 
 <hr>
-<p align="center"><a href="#supported-services">Supported Services</a> &bull; <a href="#description">Description</a> &bull; <a href="#features">Features</a> &bull; <a href="#installation-and-updates">Installation and updates</a> &bull; <a href="#contribution">Contribution</a> &bull; <a href="#acknowledgements">Acknowledgements</a> &bull; <a href="#license">License</a></p>
+<p align="center"><a href="#description">Description</a> &bull; <a href="#features">Features</a> &bull; <a href="#installation-and-updates">Installation and updates</a> &bull; <a href="#contribution">Contribution</a> &bull; <a href="#acknowledgements">Acknowledgements</a> &bull; <a href="#privacy-policy">Privacy Policy</a> &bull; <a href="#license">License</a></p>
 <hr>
 
 > [!warning]
@@ -20,11 +20,7 @@ Since it is free and open-source software, MaterialPipe does not use any proprie
 
 **Powered by [NewPipe Extractor](https://github.com/TeamNewPipe/NewPipeExtractor).**
 
-### Supported Services
 
-MaterialPipe currently supports these services through the NewPipe Extractor:
-
-* YouTube and YouTube Music
 
 ### Features
 
@@ -48,6 +44,9 @@ MaterialPipe currently supports these services through the NewPipe Extractor:
 
 You can install MaterialPipe by downloading the APK from the GitHub Releases page once available, or by building it from source.
 
+This is the SHA-256 fingerprint of MaterialPipe's signing key to verify downloaded APKs which are signed by us:
+`03:48:CE:A3:20:F2:2F:72:A7:E2:25:51:DE:B5:5F:67:D5:72:FE:20:A0:F1:BF:40:1D:99:18:CD:0D:62:5F:1E`
+
 ### Build from source
 
 To build a debug APK yourself:
@@ -57,7 +56,7 @@ To build a debug APK yourself:
 
 ## Contribution
 
-Whether you have ideas, design changes, code cleaning, or even major code changes, help is always welcome. Since this project is built with Jetpack Compose, it is a great place to learn and experiment with modern Android UI development!
+Whether you have ideas, translations, design changes, code cleaning, or even major code changes, help is always welcome. The app gets better and better with each contribution, no matter how big or small! If you'd like to get involved, check our [contribution notes](CONTRIBUTING.md).
 
 ## Acknowledgements
 
@@ -67,6 +66,10 @@ This project wouldn't be possible without the incredible work of the following o
 * **[SponsorBlock](https://sponsor.ajay.app/)**: For providing the API and community-sourced data to skip in-video sponsor segments.
 * **[Return YouTube Dislike](https://returnyoutubedislike.com/)**: For the API that restores dislike counts.
 * **[DeArrow](https://dearrow.ajay.app/)**: For the API that provides community-sourced titles and thumbnails to replace clickbait.
+
+## Privacy Policy
+
+MaterialPipe aims to provide a private, anonymous experience for using web-based media services. Therefore, the app does not collect any data without your consent. Since MaterialPipe is powered by the NewPipe Extractor, you can review their privacy policy for details on what data is sent and stored by the core extractor [here](https://newpipe.net/legal/privacy/).
 
 ## License
 [![GNU GPLv3 Image](https://www.gnu.org/graphics/gplv3-127x51.png)](https://www.gnu.org/licenses/gpl-3.0.en.html)  
