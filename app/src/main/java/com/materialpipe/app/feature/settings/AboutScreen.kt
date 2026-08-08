@@ -103,7 +103,7 @@ fun AboutScreen(
             ) {
                 HorizontalDivider(modifier = Modifier.padding(bottom = 24.dp))
 
-                AboutDetailRow(label = "Developer", value = "MaterialPipe Team")
+                AboutDetailRow(label = "Developer", value = "heyshaquib")
                 Spacer(modifier = Modifier.height(16.dp))
                 AboutDetailRow(label = "License", value = "GPLv3")
                 Spacer(modifier = Modifier.height(16.dp))
