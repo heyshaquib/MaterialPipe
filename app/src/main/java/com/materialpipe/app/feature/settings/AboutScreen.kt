@@ -87,7 +87,7 @@ fun AboutScreen(
             
             // Version
             Text(
-                text = "Version 1.0.0",
+                text = "Version ${com.materialpipe.app.BuildConfig.VERSION_NAME}",
                 style = MaterialTheme.typography.bodyMedium,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
                 modifier = Modifier.padding(top = 8.dp)
@@ -105,7 +105,7 @@ fun AboutScreen(
 
                 AboutDetailRow(label = "Developer", value = "MaterialPipe Team")
                 Spacer(modifier = Modifier.height(16.dp))
-                AboutDetailRow(label = "License", value = "Open Source")
+                AboutDetailRow(label = "License", value = "GPLv3")
                 Spacer(modifier = Modifier.height(16.dp))
                 AboutDetailRow(label = "Platform", value = "Android")
 
