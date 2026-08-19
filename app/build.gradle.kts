@@ -17,11 +17,11 @@ if (keystorePropertiesFile.exists()) {
 }
 
 android {
-    namespace = "com.materialpipe.app"
+    namespace = "dev.heyshaquib.materialpipe"
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "com.materialpipe.app"
+        applicationId = "dev.heyshaquib.materialpipe"
         minSdk = 26
         targetSdk = 35
         versionCode = 3

@@ -26,6 +26,8 @@ local.properties
 .DS_Store
 
 # Signing
+*.jks
+*.keystore
 keystore.properties
 keystore/
 

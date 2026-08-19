@@ -11,7 +11,7 @@
 -dontwarn java.beans.**
 
 # Keep Room entities
--keep class com.materialpipe.app.core.database.entity.** { *; }
+-keep class dev.heyshaquib.materialpipe.core.database.entity.** { *; }
 
 # Keep serialization
 -keepattributes *Annotation*
