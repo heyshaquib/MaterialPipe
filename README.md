@@ -44,8 +44,9 @@ Since it is free and open-source software, MaterialPipe does not use any proprie
 
 You can install MaterialPipe by downloading the APK from the GitHub Releases page once available, or by building it from source.
 
-This is the SHA-256 fingerprint of MaterialPipe's signing key to verify downloaded APKs which are signed by us:
-`03:48:CE:A3:20:F2:2F:72:A7:E2:25:51:DE:B5:5F:67:D5:72:FE:20:A0:F1:BF:40:1D:99:18:CD:0D:62:5F:1E`
+These are the cryptographic fingerprints of MaterialPipe's signing key to verify downloaded APKs which are signed by us:
+- **SHA-256**: `60:A7:17:28:2C:D5:2B:AD:98:73:54:1F:86:33:09:C6:54:2E:6B:71:3E:23:D7:9E:A8:92:75:6F:09:7C:54:FE`
+- **SHA-1**: `6C:C9:9C:33:07:4E:49:26:07:05:C1:54:4F:40:72:3D:B4:DA:E2:C8`
 
 ### Build from source
 
