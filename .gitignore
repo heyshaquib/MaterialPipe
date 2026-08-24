@@ -48,3 +48,7 @@ desktop.ini
 # Testing & Reports
 /app/build/reports/
 /app/build/test-results/
+
+# Documentation and External Resources
+docs/
+stuff/
