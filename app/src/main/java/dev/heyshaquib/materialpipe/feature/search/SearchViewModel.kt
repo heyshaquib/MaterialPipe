@@ -188,7 +188,7 @@ private fun InfoItem.toSearchResultItem(): SearchResultItem? {
         is StreamInfoItem -> SearchResultItem.Video(
             VideoItem(
                 url = url,
-                title = name ?: "",
+                title = name,
                 channelName = uploaderName ?: "",
                 channelUrl = uploaderUrl,
                 channelAvatarUrl = FormatUtils.getBestThumbnailUrl(uploaderAvatars),
@@ -202,7 +202,7 @@ private fun InfoItem.toSearchResultItem(): SearchResultItem? {
         is ChannelInfoItem -> SearchResultItem.Channel(
             SearchChannelItem(
                 url = url,
-                name = name ?: "",
+                name = name,
                 avatarUrl = FormatUtils.getBestThumbnailUrl(thumbnails),
                 subscriberCount = subscriberCount,
                 description = description,
@@ -212,7 +212,7 @@ private fun InfoItem.toSearchResultItem(): SearchResultItem? {
         is PlaylistInfoItem -> SearchResultItem.Playlist(
             SearchPlaylistItem(
                 url = url,
-                title = name ?: "",
+                title = name,
                 uploaderName = uploaderName ?: "",
                 thumbnailUrl = FormatUtils.getBestThumbnailUrl(thumbnails),
                 streamCount = streamCount,

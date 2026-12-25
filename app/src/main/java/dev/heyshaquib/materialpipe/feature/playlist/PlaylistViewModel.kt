@@ -121,7 +121,7 @@ class PlaylistViewModel @Inject constructor(
                     .filterIsInstance<StreamInfoItem>()
                     .map {
                         VideoItem(
-                            url = it.url, title = it.name ?: "",
+                            url = it.url, title = it.name,
                             channelName = it.uploaderName ?: "", channelUrl = it.uploaderUrl,
                             channelAvatarUrl = FormatUtils.getBestThumbnailUrl(it.uploaderAvatars),
                             thumbnailUrl = FormatUtils.getBestThumbnailUrl(it.thumbnails),
@@ -132,10 +132,10 @@ class PlaylistViewModel @Inject constructor(
                     }
                 val existingPlaylists = playlistRepository.localPlaylists.firstOrNull() ?: emptyList()
                 val isBookmarked = existingPlaylists.any { it.remoteUrl == url }
-                val streamCount = info.streamCount?.toInt() ?: videos.size
+                val streamCount = info.streamCount.toInt()
                 _uiState.value = PlaylistUiState.Success(
                     url = url, 
-                    name = info.name ?: "Playlist", 
+                    name = info.name, 
                     videos = videos, 
                     isLocal = false, 
                     isBookmarked = isBookmarked,
@@ -160,7 +160,7 @@ class PlaylistViewModel @Inject constructor(
                         .filterIsInstance<StreamInfoItem>()
                         .map {
                             VideoItem(
-                                url = it.url, title = it.name ?: "",
+                                url = it.url, title = it.name,
                                 channelName = it.uploaderName ?: "", channelUrl = it.uploaderUrl,
                                 channelAvatarUrl = FormatUtils.getBestThumbnailUrl(it.uploaderAvatars),
                                 thumbnailUrl = FormatUtils.getBestThumbnailUrl(it.thumbnails),

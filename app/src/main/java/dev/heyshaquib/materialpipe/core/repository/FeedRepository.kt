@@ -50,7 +50,7 @@ class FeedRepository @Inject constructor(
                         
                         FeedEntity(
                             url = item.url,
-                            title = item.name ?: "",
+                            title = item.name,
                             channelName = item.uploaderName ?: sub.name,
                             channelUrl = item.uploaderUrl ?: sub.url,
                             channelAvatarUrl = FormatUtils.getBestThumbnailUrl(item.uploaderAvatars) ?: sub.avatarUrl,

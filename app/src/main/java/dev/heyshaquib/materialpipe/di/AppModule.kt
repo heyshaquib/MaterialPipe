@@ -59,7 +59,7 @@ object AppModule {
             AppDatabase::class.java,
             "materialpipe_database"
         )
-            .fallbackToDestructiveMigration()
+            .fallbackToDestructiveMigration(dropAllTables = true)
             .build()
     }
 

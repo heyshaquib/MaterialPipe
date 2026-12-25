@@ -31,7 +31,7 @@ class SubscriptionRepository @Inject constructor(
             val channelInfo = ChannelInfo.getInfo(ServiceList.YouTube, channelUrl)
             val entity = SubscriptionEntity(
                 url = channelInfo.url,
-                name = channelInfo.name ?: "",
+                name = channelInfo.name,
                 avatarUrl = FormatUtils.getBestThumbnailUrl(channelInfo.avatars),
                 subscriberCount = channelInfo.subscriberCount,
                 description = channelInfo.description

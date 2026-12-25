@@ -48,7 +48,7 @@ fun ThumbnailImage(
 
     // Automatically attempt to upgrade hqdefault.jpg to hq720.jpg (stripping downscale params)
     val highResUrl = remember(url) {
-        if (url != null && url.contains("hqdefault.jpg")) {
+        if (url.contains("hqdefault.jpg")) {
             val upgraded = url.substringBefore("?").replace("hqdefault.jpg", "hq720.jpg")
             android.util.Log.d("ThumbnailImage", "Upgraded $url -> $upgraded")
             upgraded

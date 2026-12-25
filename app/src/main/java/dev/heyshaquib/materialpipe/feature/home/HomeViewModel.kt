@@ -173,7 +173,7 @@ class HomeViewModel @Inject constructor(
 
 private fun StreamInfoItem.toVideoItem() = VideoItem(
     url = url,
-    title = name ?: "",
+    title = name,
     channelName = uploaderName ?: "",
     channelUrl = uploaderUrl,
     channelAvatarUrl = FormatUtils.getBestThumbnailUrl(uploaderAvatars),

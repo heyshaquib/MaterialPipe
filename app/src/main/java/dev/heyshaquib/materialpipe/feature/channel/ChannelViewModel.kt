@@ -71,7 +71,7 @@ class ChannelViewModel @Inject constructor(
 
                 val data = ChannelUiData(
                     url = info.url,
-                    name = info.name ?: "",
+                    name = info.name,
                     avatarUrl = FormatUtils.getBestThumbnailUrl(info.avatars),
                     bannerUrl = FormatUtils.getHighResThumbnailUrl(info.banners),
                     description = info.description,
@@ -115,7 +115,7 @@ class ChannelViewModel @Inject constructor(
 
 private fun StreamInfoItem.toVideoItem() = VideoItem(
     url = url,
-    title = name ?: "",
+    title = name,
     channelName = uploaderName ?: "",
     channelUrl = uploaderUrl,
     channelAvatarUrl = FormatUtils.getBestThumbnailUrl(uploaderAvatars),

@@ -207,7 +207,7 @@ class PlaylistRepository @Inject constructor(
     fun streamInfoItemToEntity(item: StreamInfoItem): StreamEntity {
         return StreamEntity(
             url = item.url,
-            title = item.name ?: "",
+            title = item.name,
             streamType = item.streamType?.name ?: StreamType.VIDEO_STREAM.name,
             duration = item.duration,
             uploader = item.uploaderName ?: "",

@@ -128,7 +128,7 @@ class StreamRepository @Inject constructor(
     private fun streamInfoToEntity(info: StreamInfo): StreamEntity {
         return StreamEntity(
             url = info.url,
-            title = info.name ?: "",
+            title = info.name,
             streamType = info.streamType?.name ?: StreamType.VIDEO_STREAM.name,
             duration = info.duration,
             uploader = info.uploaderName ?: "",
